@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#163a2d" />
+    <meta
+      name="description"
+      content="Ruta B — app gratuita para preparar el teórico del permiso B de la DGT: temario completo actualizado a 2026, 3.040 preguntas con explicación, banco de falladas y simulacro de examen. Funciona sin conexión."
+    />
+    <meta name="apple-mobile-web-app-title" content="Ruta B" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Ruta B — Test y temario del permiso B (DGT)</title>
+    <script>
+      // Aplica el tema y el tamaño de letra antes del primer pintado para evitar destellos.
+      try {
+        var saved = JSON.parse(localStorage.getItem('ruta-b-settings-v1') || '{}');
+        var theme = saved.theme || 'system';
+        if (theme === 'system') theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+        if (saved.fontScale === 'large') document.documentElement.dataset.fontScale = 'large';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-B3Hsa78b.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-e1jF6aq6.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

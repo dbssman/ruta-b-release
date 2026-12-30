@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Baliza V-16 sobre el techo del vehículo</title>
+  <desc id="d">Turismo inmovilizado en el arcén con una baliza V-16 amarilla colocada en el techo, emitiendo destellos visibles, y las luces de emergencia encendidas.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16241F"/>
+      <stop offset="1" stop-color="#2E4A3F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFD166" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#F5A623" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B332F"/>
+      <stop offset="1" stop-color="#1B211E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="106" cy="74" r="26" fill="#F6E7B8" opacity=".9"/>
+  <circle cx="118" cy="66" r="24" fill="#16241F"/>
+  <g fill="#F6E7B8" opacity=".55">
+    <circle cx="258" cy="56" r="2"/><circle cx="330" cy="92" r="1.6"/><circle cx="466" cy="48" r="2.2"/><circle cx="556" cy="90" r="1.4"/><circle cx="590" cy="44" r="1.8"/>
+  </g>
+  <rect y="236" width="640" height="124" fill="url(#road)"/>
+  <path d="M0 238H640" stroke="#D8D2C1" stroke-width="5" opacity=".8"/>
+  <path d="M0 298H640" stroke="#D8D2C1" stroke-width="4" stroke-dasharray="34 28" opacity=".55"/>
+  <g transform="translate(150 148)">
+    <ellipse cx="188" cy="142" rx="186" ry="18" fill="#000" opacity=".35"/>
+    <path d="M34 132c-20 0-28-12-28-26 0-16 10-25 30-28l16-3 37-42c8-9 19-14 32-14h128c17 0 31 6 43 19l29 34 56 10c25 4 39 15 39 31 0 12-9 19-25 19H34z" fill="#E8E3D8"/>
+    <path d="M152 78c5-7 12-11 21-11h56v39h-110l33-28z" fill="#8FA8B5"/>
+    <path d="M262 67h1c11 0 20 4 28 13l17 26h-48V67z" fill="#8FA8B5"/>
+    <path d="M36 101h404" stroke="#C9C2B4" stroke-width="4"/>
+    <rect x="36" y="112" width="38" height="13" rx="6" fill="#F2B84B"/>
+    <rect x="372" y="112" width="38" height="13" rx="6" fill="#D9534F"/>
+    <circle cx="104" cy="134" r="30" fill="#202724"/><circle cx="104" cy="134" r="15" fill="#BFC7C2"/>
+    <circle cx="334" cy="134" r="30" fill="#202724"/><circle cx="334" cy="134" r="15" fill="#BFC7C2"/>
+    <g transform="translate(226 12)">
+      <circle cx="0" cy="-4" r="92" fill="url(#glow)"/>
+      <rect x="-27" y="0" width="54" height="24" rx="11" fill="#1C231F"/>
+      <rect x="-20" y="-19" width="40" height="28" rx="9" fill="#F7B733"/>
+      <rect x="-15" y="-14" width="30" height="18" rx="5" fill="#FFE199" opacity=".85"/>
+      <path d="M-29 21h58" stroke="#0E1311" stroke-width="5" stroke-linecap="round"/>
+      <g stroke="#FFD166" stroke-width="4" stroke-linecap="round">
+        <path d="M-44 -16l-17-9"/><path d="M44 -16l17-9"/><path d="M0 -31v-18"/><path d="M-38 -34l-12-12"/><path d="M38 -34l12-12"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="40" y="36" width="206" height="38" rx="19" fill="#F5F1E8"/>
+    <text x="143" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="#1C2B24">V-16 en el techo</text>
+    <rect x="40" y="320" width="270" height="28" rx="14" fill="#F5F1E8" opacity=".94"/>
+    <text x="175" y="339" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1C2B24">Luz amarilla + emergencia + posición si toca</text>
+  </g>
+</svg>

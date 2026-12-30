@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Carretera multicarril</title>
+  <desc id="d">Vía de doble calzada con dos carriles por sentido, separadas por una mediana. Cada calzada tiene dos carriles y los sentidos de circulación van en direcciones opuestas.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <rect x="28" y="105" width="584" height="150" rx="18" fill="#37423D"/>
+  <rect x="28" y="173" width="584" height="14" fill="#F5F1E8"/>
+  <path d="M48 180H592" stroke="#2F7D5B" stroke-width="4" stroke-dasharray="2 16" stroke-linecap="round"/>
+  <path d="M48 143H592" stroke="#D7DDD6" stroke-width="3" stroke-dasharray="22 18" opacity=".65"/>
+  <path d="M48 217H592" stroke="#D7DDD6" stroke-width="3" stroke-dasharray="22 18" opacity=".65"/>
+  <path d="M40 111V249M600 111V249" stroke="#F5F1E8" stroke-width="4" opacity=".85"/>
+  <g fill="#F5C86A">
+    <path d="M180 141l30 15-30 15v-9h-44v-12h44z"/>
+    <path d="M410 145l24 11-24 11v-7h-34v-8h34z" opacity=".8"/>
+    <path d="M460 229l-30-15 30-15v9h44v12h-44z"/>
+    <path d="M230 226l-24-11 24-11v7h34v8h-34z" opacity=".8"/>
+  </g>
+  <g fill="#1C2B24">
+    <text x="40" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Carretera multicarril</text>
+    <text x="40" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5E6861">Dos carriles por sentido, separados o delimitados</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1C2B24">
+    <rect x="448" y="284" width="164" height="34" rx="17" fill="#E6EFE9"/>
+    <text x="530" y="306" text-anchor="middle">2 carriles por sentido</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6C756F">
+    <text x="40" y="306">Puede tener cruces y semáforos al mismo nivel</text>
+  </g>
+</svg>

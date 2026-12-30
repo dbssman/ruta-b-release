@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Adelantamiento a un ciclista con 1,5 metros de separación</title>
+  <desc id="d">Un turismo cambia de carril para adelantar a un ciclista en una vía de dos carriles por sentido y deja una distancia lateral de seguridad de al menos 1,5 metros.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <text x="40" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1C2B24">Adelantar a un ciclista</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64716A">1,5 m o cambio completo de carril · 20 km/h menos fuera de poblado</text>
+  <rect x="52" y="104" width="536" height="206" rx="24" fill="#37423D"/>
+  <path d="M52 207H588" stroke="#E8E3D8" stroke-width="4" stroke-dasharray="30 20" opacity=".6"/>
+  <path d="M76 106V308M564 106V308" stroke="#F5F1E8" stroke-width="5" opacity=".7"/>
+  <!-- left lane shifted car -->
+  <g transform="translate(348 122)">
+    <rect x="0" y="0" width="92" height="156" rx="32" fill="#D9A441"/>
+    <rect x="21" y="22" width="50" height="42" rx="14" fill="#FFF2CC" opacity=".9"/>
+    <rect x="21" y="86" width="50" height="26" rx="11" fill="#B27E2C"/>
+    <rect x="8" y="18" width="10" height="18" rx="5" fill="#FFF4D6"/>
+    <rect x="74" y="18" width="10" height="18" rx="5" fill="#FFF4D6"/>
+  </g>
+  <!-- cyclist in right lane -->
+  <g transform="translate(160 120)">
+    <rect x="30" y="0" width="136" height="170" rx="14" fill="#F5F1E8" opacity=".08"/>
+    <!-- wheels top-view simplified -->
+    <circle cx="30" cy="38" r="23" fill="none" stroke="#F5F1E8" stroke-width="5"/>
+    <circle cx="30" cy="132" r="23" fill="none" stroke="#F5F1E8" stroke-width="5"/>
+    <path d="M30 38L30 132M30 70L54 84M30 94L18 106" stroke="#F5F1E8" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="30" cy="70" r="13" fill="#F2B84B"/>
+    <rect x="24" y="60" width="12" height="34" rx="6" fill="#1C2B24"/>
+    <path d="M30 94L16 84M30 94L44 104" stroke="#1C2B24" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- 1.5m arrow between car and cyclist -->
+  <g>
+    <path d="M208 193H336" stroke="#F6C85F" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+    <path d="M206 193l14-9v18zM338 193l-14-9v18z" fill="#F6C85F"/>
+    <rect x="230" y="150" width="88" height="32" rx="16" fill="#F5F1E8"/>
+    <text x="274" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1C2B24">1,5 m</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+    <rect x="52" y="326" width="222" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="163" y="342" text-anchor="middle" fill="#1C2B24">Un carril por sentido: 1,5 m</text>
+    <rect x="286" y="326" width="300" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="436" y="342" text-anchor="middle" fill="#1C2B24">Varios carriles por sentido: cambia de carril</text>
+  </g>
+</svg>

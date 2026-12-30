@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Carril de emergencia con dos carriles por sentido</title>
+  <desc id="d">Vista cenital de una autopista de dos carriles en el mismo sentido. Los coches del carril izquierdo se apartan a la izquierda y los del derecho a la derecha, dejando un pasillo central por el que avanza una ambulancia.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <text x="40" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1C2B24">Pasillo de emergencia · 2 carriles</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64716A">El hueco queda en el centro, entre los dos carriles</text>
+  <rect x="64" y="98" width="512" height="222" rx="26" fill="#37423D"/>
+  <path d="M88 209H552" stroke="#E8E3D8" stroke-width="4" stroke-dasharray="26 20" opacity=".45"/>
+  <path d="M86 101V317M554 101V317" stroke="#F5F1E8" stroke-width="5" opacity=".7"/>
+  <!-- left lane cars shifted left -->
+  <g fill="#E7DFCF">
+    <rect x="108" y="126" width="70" height="112" rx="24"/>
+    <rect x="130" y="142" width="26" height="34" rx="10" fill="#9BB4C0"/>
+    <rect x="108" y="260" width="70" height="44" rx="20" opacity=".75"/>
+  </g>
+  <g fill="#D6A34A">
+    <rect x="112" y="230" width="62" height="100" rx="22"/>
+    <rect x="131" y="244" width="24" height="32" rx="9" fill="#FFF2CC"/>
+  </g>
+  <!-- right lane cars shifted right -->
+  <g fill="#D9D3C5">
+    <rect x="464" y="134" width="70" height="118" rx="25"/>
+    <rect x="486" y="150" width="26" height="36" rx="10" fill="#9BB4C0"/>
+  </g>
+  <g fill="#9E5B4B">
+    <rect x="464" y="268" width="70" height="42" rx="20" opacity=".85"/>
+  </g>
+  <!-- corridor -->
+  <rect x="286" y="104" width="68" height="210" rx="22" fill="#F5F1E8" opacity=".1"/>
+  <g stroke="#F6C85F" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 14">
+    <path d="M276 118V308"/><path d="M364 118V308"/>
+  </g>
+  <!-- ambulance -->
+  <g transform="translate(286 214)">
+    <rect x="0" y="0" width="68" height="100" rx="20" fill="#F7F4EC"/>
+    <rect x="0" y="34" width="68" height="28" fill="#D9534F"/>
+    <path d="M34 42v12M28 48h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <rect x="14" y="8" width="40" height="20" rx="8" fill="#8FA8B5"/>
+    <rect x="14" y="74" width="40" height="14" rx="7" fill="#8FA8B5"/>
+    <path d="M34 200l0 16" stroke="#F5F1E8" stroke-width="4" opacity=".2"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+    <rect x="88" y="328" width="182" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="179" y="344" text-anchor="middle" fill="#1C2B24">Izquierdo → a la izquierda</text>
+    <rect x="380" y="328" width="172" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="466" y="344" text-anchor="middle" fill="#1C2B24">Derecho → a la derecha</text>
+  </g>
+</svg>

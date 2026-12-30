@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Autocaravana estacionada correctamente</title>
+  <desc id="d">Autocaravana estacionada sobre sus neumáticos, con calzos, sin toldo desplegado ni mesas fuera y sin verter aguas residuales.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <circle cx="552" cy="76" r="34" fill="#F4D48A"/>
+  <path d="M0 274h640v86H0z" fill="#E7E0D2"/>
+  <path d="M0 274h640" stroke="#D6CCB9" stroke-width="3"/>
+  <text x="40" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1C2B24">Autocaravana: estacionar bien</text>
+  <text x="40" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64716A">Solo neumáticos · sin toldo ni enseres fuera · sin verter fluidos</text>
+  <g transform="translate(128 114)">
+    <ellipse cx="196" cy="172" rx="200" ry="15" fill="#C9C0AE" opacity=".65"/>
+    <!-- body -->
+    <path d="M24 80c0-20 12-32 34-36l262-22c26-2 44 6 58 24l24 30c10 12 14 26 14 44v42H24V80z" fill="#F7F4EC" stroke="#26342E" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M24 112h398v10H24z" fill="#2F7D5B"/>
+    <path d="M24 128h398v6H24z" fill="#E2A23B"/>
+    <!-- cab -->
+    <path d="M330 46l38 3c18 2 30 10 40 24l16 22h-94V46z" fill="#9BB7C4" stroke="#26342E" stroke-width="3"/>
+    <rect x="58" y="58" width="80" height="42" rx="8" fill="#9BB7C4" stroke="#26342E" stroke-width="3"/>
+    <rect x="160" y="52" width="80" height="42" rx="8" fill="#9BB7C4" stroke="#26342E" stroke-width="3"/>
+    <rect x="262" y="82" width="46" height="100" rx="7" fill="#E6E0D3" stroke="#26342E" stroke-width="3"/>
+    <circle cx="298" cy="136" r="4" fill="#26342E"/>
+    <rect x="16" y="104" width="22" height="12" rx="5" fill="#F0B95B"/>
+    <rect x="406" y="98" width="8" height="34" rx="3" fill="#D9534F"/>
+    <!-- wheels + chocks -->
+    <circle cx="112" cy="162" r="34" fill="#26342E"/><circle cx="112" cy="162" r="16" fill="#D7D3C7"/>
+    <circle cx="326" cy="162" r="34" fill="#26342E"/><circle cx="326" cy="162" r="16" fill="#D7D3C7"/>
+    <path d="M72 188l24-16v24H72zM118 172l24 16v8h-24z" fill="#D9A441" stroke="#26342E" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M286 188l24-16v24h-24zM332 172l24 16v8h-24z" fill="#D9A441" stroke="#26342E" stroke-width="2" stroke-linejoin="round"/>
+    <!-- no awning / no chairs symbols -->
+    <g transform="translate(438 28)">
+      <circle cx="0" cy="0" r="30" fill="#FBE6E1"/>
+      <path d="M-12 -12l24 24M12 -12l-24 24" stroke="#D9534F" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1C2B24">
+    <rect x="128" y="316" width="142" height="26" rx="13" fill="#DDEBE4"/>
+    <text x="199" y="333" text-anchor="middle">Sobre neumáticos + calzos</text>
+    <rect x="284" y="316" width="196" height="26" rx="13" fill="#FBE6E1"/>
+    <text x="382" y="333" text-anchor="middle">Sin toldo, mesas ni fluidos</text>
+  </g>
+</svg>

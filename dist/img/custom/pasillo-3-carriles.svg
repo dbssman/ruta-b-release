@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Carril de emergencia con tres carriles por sentido</title>
+  <desc id="d">Vista cenital de una autovía de tres carriles en el mismo sentido. El pasillo de emergencia se forma entre el carril más a la izquierda y el contiguo; los vehículos de los demás carriles se apartan a la derecha.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <text x="40" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1C2B24">Pasillo de emergencia · 3 carriles</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64716A">Entre el carril más a la izquierda y el contiguo</text>
+  <rect x="64" y="98" width="512" height="222" rx="26" fill="#37423D"/>
+  <path d="M84 101V317M532 101V317" stroke="#F5F1E8" stroke-width="5" opacity=".7"/>
+  <path d="M214 104V314M362 104V314" stroke="#E8E3D8" stroke-width="4" stroke-dasharray="24 18" opacity=".4"/>
+  <!-- leftmost lane shifted left -->
+  <g>
+    <rect x="88" y="128" width="62" height="104" rx="22" fill="#D6A34A"/>
+    <rect x="105" y="142" width="26" height="30" rx="9" fill="#FFF2CC"/>
+    <rect x="88" y="252" width="62" height="52" rx="22" fill="#E7DFCF"/>
+  </g>
+  <!-- corridor between lane 1 and lane 2 -->
+  <rect x="186" y="108" width="84" height="204" rx="24" fill="#F5F1E8" opacity=".1"/>
+  <g stroke="#F6C85F" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 14">
+    <path d="M182 118V304"/><path d="M274 118V304"/>
+  </g>
+  <g transform="translate(192 204)">
+    <rect x="0" y="0" width="64" height="98" rx="20" fill="#F7F4EC"/>
+    <rect x="0" y="32" width="64" height="28" fill="#D9534F"/>
+    <path d="M32 40v12M26 46h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <rect x="13" y="8" width="38" height="19" rx="8" fill="#8FA8B5"/>
+    <rect x="13" y="72" width="38" height="14" rx="7" fill="#8FA8B5"/>
+  </g>
+  <!-- middle and right lanes shifted right -->
+  <g>
+    <rect x="404" y="130" width="68" height="112" rx="24" fill="#D9D3C5"/>
+    <rect x="425" y="146" width="26" height="34" rx="10" fill="#9BB4C0"/>
+    <rect x="470" y="264" width="70" height="44" rx="20" fill="#9E5B4B"/>
+    <rect x="492" y="278" width="26" height="16" rx="7" fill="#F4D8CF"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+    <rect x="88" y="328" width="138" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="157" y="344" text-anchor="middle" fill="#1C2B24">Izquierdo: a la izquierda</text>
+    <rect x="308" y="328" width="174" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="395" y="344" text-anchor="middle" fill="#1C2B24">Central y derecho: a la derecha</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Cinco metros detrás de un ciclista en ciudad</title>
+  <desc id="d">En una calle urbana, un turismo circula detrás de un ciclista en el mismo carril y deja una distancia mínima de cinco metros.</desc>
+  <rect width="640" height="360" fill="#F5F1E8"/>
+  <text x="40" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1C2B24">En ciudad, detrás de una bici</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64716A">Separación mínima de 5 metros en el mismo carril</text>
+  <rect x="150" y="98" width="340" height="216" rx="26" fill="#37423D"/>
+  <g stroke="#F5F1E8" stroke-width="5" opacity=".7">
+    <path d="M170 100V312M470 100V312"/>
+  </g>
+  <g fill="#CFD6CF" opacity=".45">
+    <rect x="120" y="160" width="30" height="16" rx="6"/><rect x="120" y="236" width="30" height="16" rx="6"/>
+    <rect x="490" y="160" width="30" height="16" rx="6"/><rect x="490" y="236" width="30" height="16" rx="6"/>
+  </g>
+  <!-- cyclist ahead -->
+  <g transform="translate(300 128)">
+    <circle cx="20" cy="24" r="15" fill="none" stroke="#F5F1E8" stroke-width="4"/>
+    <circle cx="20" cy="76" r="15" fill="none" stroke="#F5F1E8" stroke-width="4"/>
+    <path d="M20 24V76M20 40L36 48M20 52L10 60" stroke="#F5F1E8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="20" cy="40" r="9" fill="#F2B84B"/>
+    <rect x="16" y="32" width="8" height="24" rx="4" fill="#1C2B24"/>
+  </g>
+  <!-- car behind -->
+  <g transform="translate(280 248)">
+    <rect x="0" y="0" width="80" height="56" rx="22" fill="#D9A441"/>
+    <rect x="18" y="9" width="44" height="24" rx="9" fill="#FFF2CC" opacity=".9"/>
+  </g>
+  <!-- 5m arrow -->
+  <g>
+    <path d="M320 212V244" stroke="#F6C85F" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
+    <path d="M320 210l-9 13h18zM320 246l-9-13h18z" fill="#F6C85F"/>
+    <rect x="342" y="214" width="84" height="30" rx="15" fill="#F5F1E8"/>
+    <text x="384" y="235" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C2B24">5 m</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+    <rect x="196" y="326" width="248" height="24" rx="12" fill="#E6EFE9"/>
+    <text x="320" y="342" text-anchor="middle" fill="#1C2B24">Si vas a adelantarlo, cambia de carril o deja 1,5 m</text>
+  </g>
+</svg>
