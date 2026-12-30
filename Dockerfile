@@ -1,5 +1,7 @@
 # Imagen de produccion de Ruta B a partir de la build estatica verificada (dist/).
 FROM nginx:1.29-alpine
+# Valor por defecto para ejecutar en cualquier host Docker; Railway inyecta PORT.
+ENV PORT=8080
 COPY nginx.conf.template /etc/nginx/templates/default.conf.template
 COPY dist /usr/share/nginx/html
 EXPOSE 8080

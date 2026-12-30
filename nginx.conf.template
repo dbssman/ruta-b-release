@@ -31,20 +31,32 @@ server {
   add_header X-Frame-Options "SAMEORIGIN" always;
   add_header Referrer-Policy "strict-origin-when-cross-origin" always;
 
+  # Ojo: en nginx, un add_header dentro de un location anula los add_header
+  # del server; por eso cada location repite las cabeceras de seguridad.
+
   # Los assets compilados llevan hash: caché larga e inmutable.
   location /assets/ {
     add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
     try_files $uri =404;
   }
 
   # Imágenes del banco (nombres estables): caché de 30 días.
   location /img/ {
     add_header Cache-Control "public, max-age=2592000";
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
     try_files $uri =404;
   }
 
   location /icons/ {
     add_header Cache-Control "public, max-age=2592000";
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
     try_files $uri =404;
   }
 
@@ -59,11 +71,16 @@ server {
   location = /sw.js {
     add_header Cache-Control "no-cache, no-store, must-revalidate" always;
     add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
   }
 
   location = /manifest.webmanifest {
     default_type application/manifest+json;
     add_header Cache-Control "no-cache" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
     try_files $uri =404;
   }
 
